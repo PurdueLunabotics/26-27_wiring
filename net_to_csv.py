@@ -7,16 +7,19 @@ DEFAULT_COLOR = "Black"
 DEFAULT_GAUGE = "22"
 DEFAULT_DIAMETER = ""
 DEFAULT_INSULATION = "0.3"
+DEFAULT_BEND_RADIUS = ""
 
-# Format: "KEYWORD": (Color, Gauge, Diameter, Insulation)
-# Matches if the net name contains the keyword (case-insensitive).
+# Default bend radius by wire gauge
+GAUGE_BEND_RADIUS = {
+    "10": "1",
+    "16": "0.75",
+    "22": "0.5",
+}
+
+# Format: "KEYWORD": (Color, Gauge, Diameter, Insulation, Bend Radius)
+# Leave a field as "" to fall back to the default or gauge-based lookup.
 NET_RULES = {
-    "USB": ("Black", "22", "5", ""),
-    "GND": ("Black", "18", "", ""),
-    "12V": ("Red", "18", "", ""),
-    "24V": ("Red", "16", "", ""),
-    "5V": ("Orange", "22", "", ""),
-    "3V3": ("Yellow", "22", "", ""),
+    "USB": ("Black", "", "5", "0", "1")
 }
 
 HEADERS = [
@@ -30,6 +33,7 @@ HEADERS = [
     "Gauge",
     "Diameter",
     "Insulation",
+    "Bend Radius",
 ]
 
 
@@ -94,17 +98,18 @@ def get_symbol_positions(sch_path: Path) -> dict:
 def extract_wire_metadata(raw_net_name: str):
     """
     Parses optional [Color, Gauge] tags from KiCad net names while
-    preserving default/rule values for Diameter and Insulation.
+    preserving defaults for Diameter, Insulation, and Bend Radius.
     """
     clean_name = raw_net_name.lstrip("/")
     color = DEFAULT_COLOR
     gauge = DEFAULT_GAUGE
     diameter = DEFAULT_DIAMETER
     insulation = DEFAULT_INSULATION
+    bend_radius = DEFAULT_BEND_RADIUS
 
     # 1. Check automatic rules first (only overwrite if the rule provides a value)
     upper_name = clean_name.upper()
-    for keyword, (r_color, r_gauge, r_diam, r_ins) in NET_RULES.items():
+    for keyword, (r_color, r_gauge, r_diam, r_ins, r_bend) in NET_RULES.items():
         if keyword.upper() in upper_name:
             if r_color:
                 color = r_color
@@ -114,9 +119,11 @@ def extract_wire_metadata(raw_net_name: str):
                 diameter = r_diam
             if r_ins:
                 insulation = r_ins
+            if r_bend:
+                bend_radius = r_bend
             break
 
-    # 2. Override only Color and Gauge with explicit [bracketed] tags
+    # 2. Override Color and Gauge with explicit [bracketed] tags if present
     match = re.match(r"^(.*?)\s*\[([^\]]+)\]\s*$", clean_name)
     if match:
         clean_name = match.group(1).strip()
@@ -127,10 +134,14 @@ def extract_wire_metadata(raw_net_name: str):
             else:
                 color = tag
 
-    # 3. Safeguard: always fall back to DEFAULT_INSULATION if blank
+    # 3. Assign Bend Radius from gauge if not already set by a rule (like USB)
+    if not bend_radius:
+        bend_radius = GAUGE_BEND_RADIUS.get(gauge, DEFAULT_BEND_RADIUS)
+
+    # 4. Safeguard: always fall back to DEFAULT_INSULATION if blank
     insulation = insulation or DEFAULT_INSULATION
 
-    return clean_name, color, gauge, diameter, insulation
+    return clean_name, color, gauge, diameter, insulation, bend_radius
 
 
 def convert_kicad_net_to_csv(net_path: str, csv_path: str) -> None:
@@ -159,7 +170,7 @@ def convert_kicad_net_to_csv(net_path: str, csv_path: str) -> None:
 
         name_node = find_child(item, "name")
         raw_net_name = name_node[1] if name_node and len(name_node) > 1 else f"NET_{wire_counter}"
-        net_name, color, gauge, diameter, insulation = extract_wire_metadata(raw_net_name)
+        net_name, color, gauge, diameter, insulation, bend_radius = extract_wire_metadata(raw_net_name)
 
         nodes = []
         for sub in item[1:]:
@@ -196,6 +207,7 @@ def convert_kicad_net_to_csv(net_path: str, csv_path: str) -> None:
                 gauge,
                 diameter,
                 insulation,
+                bend_radius,
             ])
             wire_counter += 1
 
