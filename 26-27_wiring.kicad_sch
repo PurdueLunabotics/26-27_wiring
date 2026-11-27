@@ -1971,6 +1971,18 @@
 		)
 	)
 	(rectangle
+		(start 376.555 120.015)
+		(end 401.32 131.445)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "076ae595-d21b-4ce9-bf93-51a92aeebc09")
+	)
+	(rectangle
 		(start 266.7 224.155)
 		(end 294.64 256.54)
 		(stroke
@@ -2067,6 +2079,18 @@
 		(uuid "5317b4df-1ed7-4794-b476-61145238a0f7")
 	)
 	(rectangle
+		(start 335.915 129.54)
+		(end 368.3 101.6)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "5ab3cbfd-34da-40b1-8c7b-e586d8adb386")
+	)
+	(rectangle
 		(start 266.7 142.875)
 		(end 294.64 175.26)
 		(stroke
@@ -2089,6 +2113,18 @@
 			(type none)
 		)
 		(uuid "7c5493df-fab1-4080-bf39-e42622f299b0")
+	)
+	(rectangle
+		(start 377.19 79.375)
+		(end 406.4 98.425)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "7f75f4af-d3bb-45ac-8ff8-95529ed79f06")
 	)
 	(rectangle
 		(start 64.77 142.24)
@@ -2116,7 +2152,7 @@
 	)
 	(rectangle
 		(start 284.48 64.135)
-		(end 348.615 97.79)
+		(end 348.615 87.63)
 		(stroke
 			(width 0)
 			(type default)
@@ -2236,7 +2272,7 @@
 	)
 	(rectangle
 		(start 287.02 34.925)
-		(end 370.205 49.53)
+		(end 397.51 49.53)
 		(stroke
 			(width 0)
 			(type default)
@@ -2257,6 +2293,16 @@
 			(type none)
 		)
 		(uuid "f6faa05b-c91c-4fcc-8892-82a572775da8")
+	)
+	(text "Dsub"
+		(exclude_from_sim no)
+		(at 364.236 116.332 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "1a717c9f-0bc9-4d30-9439-51c6eb90e92e")
 	)
 	(text "Relay"
 		(exclude_from_sim no)
@@ -2288,6 +2334,16 @@
 		)
 		(uuid "34ea7cde-296f-46b5-9190-4b0e546b85d5")
 	)
+	(text "Linear Acutator Current Sensor\n"
+		(exclude_from_sim no)
+		(at 366.522 32.766 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "375d3408-574e-46a2-9057-b78f578b67fa")
+	)
 	(text "Drivetrain"
 		(exclude_from_sim no)
 		(at 325.12 231.14 0)
@@ -2318,6 +2374,16 @@
 		)
 		(uuid "3a59d46e-ac9c-46af-92e7-abbac71e4ab3")
 	)
+	(text "Battery Current Sensor"
+		(exclude_from_sim no)
+		(at 398.78 67.564 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "43f0b309-cb74-4d12-a675-ae977815947d")
+	)
 	(text "Extend as needed"
 		(exclude_from_sim no)
 		(at 147.32 192.532 90)
@@ -2327,6 +2393,16 @@
 			)
 		)
 		(uuid "4e670300-2034-4623-97fe-9524cdef6966")
+	)
+	(text "BMS and Fuel Gauge"
+		(exclude_from_sim no)
+		(at 404.114 120.904 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "63c2df16-2d9a-44ff-bb42-c324e1dc595b")
 	)
 	(text "Framework"
 		(exclude_from_sim no)
@@ -2506,16 +2582,6 @@
 	)
 	(wire
 		(pts
-			(xy 354.33 48.26) (xy 354.33 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "015ddc14-d067-4261-a1b8-7ebbe96c2b1a")
-	)
-	(wire
-		(pts
 			(xy 267.97 171.45) (xy 267.97 166.37)
 		)
 		(stroke
@@ -2523,6 +2589,16 @@
 			(type default)
 		)
 		(uuid "01fcee9a-dcb3-4fb1-96ed-b952b57e9af6")
+	)
+	(wire
+		(pts
+			(xy 344.17 83.82) (xy 344.17 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02d36751-faf1-4984-a272-9024b13e898c")
 	)
 	(wire
 		(pts
@@ -2636,6 +2712,16 @@
 	)
 	(wire
 		(pts
+			(xy 341.63 128.27) (xy 341.63 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ed6ac17-f557-4f48-8ec4-772c7619f65c")
+	)
+	(wire
+		(pts
 			(xy 182.88 168.91) (xy 217.17 168.91)
 		)
 		(stroke
@@ -2643,6 +2729,16 @@
 			(type default)
 		)
 		(uuid "0f9b698a-0455-459c-938f-a038c5e60acd")
+	)
+	(wire
+		(pts
+			(xy 388.62 97.79) (xy 388.62 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "137a21b9-3f88-434e-befe-3a8485e095c5")
 	)
 	(wire
 		(pts
@@ -2663,16 +2759,6 @@
 			(type default)
 		)
 		(uuid "142846cc-9098-4313-b143-ba6eb31822cc")
-	)
-	(wire
-		(pts
-			(xy 378.46 102.87) (xy 378.46 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "16b8a5a0-5295-4a73-9d34-56a3f4f75179")
 	)
 	(wire
 		(pts
@@ -2796,16 +2882,6 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 48.26) (xy 356.87 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1e1370a8-bd0e-4a9a-af47-f8bc8cf52bbc")
-	)
-	(wire
-		(pts
 			(xy 154.94 78.74) (xy 154.94 72.39)
 		)
 		(stroke
@@ -2896,16 +2972,6 @@
 	)
 	(wire
 		(pts
-			(xy 342.9 92.71) (xy 342.9 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "25362bb1-9d5e-45ae-89e8-1e9e80f9883a")
-	)
-	(wire
-		(pts
 			(xy 237.49 166.37) (xy 262.89 166.37)
 		)
 		(stroke
@@ -2956,16 +3022,6 @@
 	)
 	(wire
 		(pts
-			(xy 359.41 48.26) (xy 359.41 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "326b96d3-f36e-419e-a92f-708629a5169d")
-	)
-	(wire
-		(pts
 			(xy 100.33 121.92) (xy 281.94 121.92)
 		)
 		(stroke
@@ -2986,7 +3042,7 @@
 	)
 	(wire
 		(pts
-			(xy 375.92 102.87) (xy 375.92 134.62)
+			(xy 386.08 97.79) (xy 386.08 120.65)
 		)
 		(stroke
 			(width 0)
@@ -3053,6 +3109,26 @@
 			(type default)
 		)
 		(uuid "377322fe-40a8-4224-8f73-bdf7db4cb34a")
+	)
+	(wire
+		(pts
+			(xy 359.41 128.27) (xy 359.41 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3839c943-2d80-46e5-b491-cc9c8fc5c4fb")
+	)
+	(wire
+		(pts
+			(xy 356.87 128.27) (xy 356.87 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39088647-6b82-45f3-9fbe-dd8aeac60001")
 	)
 	(wire
 		(pts
@@ -3156,6 +3232,16 @@
 	)
 	(wire
 		(pts
+			(xy 339.09 83.82) (xy 339.09 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48027ff8-3576-4802-8a79-1b1c00beca84")
+	)
+	(wire
+		(pts
 			(xy 203.2 52.07) (xy 203.2 69.85)
 		)
 		(stroke
@@ -3163,6 +3249,16 @@
 			(type default)
 		)
 		(uuid "488f5aff-aeff-4599-b5e8-f11c3c88ea50")
+	)
+	(wire
+		(pts
+			(xy 356.87 48.26) (xy 356.87 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "496921e6-7d78-45c2-a4e6-d6a18b3ed981")
 	)
 	(wire
 		(pts
@@ -3246,13 +3342,13 @@
 	)
 	(wire
 		(pts
-			(xy 340.36 92.71) (xy 340.36 134.62)
+			(xy 354.33 48.26) (xy 354.33 104.14)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "538d93d5-7910-4fb3-909b-c9e00b24c0d6")
+		(uuid "5432632d-518c-4e30-be74-1672c80eded6")
 	)
 	(wire
 		(pts
@@ -3306,6 +3402,16 @@
 	)
 	(wire
 		(pts
+			(xy 351.79 128.27) (xy 351.79 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "577cad4d-224c-4f1c-8c57-48ee2b95cef8")
+	)
+	(wire
+		(pts
 			(xy 256.54 46.99) (xy 256.54 69.85)
 		)
 		(stroke
@@ -3343,6 +3449,16 @@
 			(type default)
 		)
 		(uuid "5b4d689d-0aa5-4a40-9af4-e7f80d0220f1")
+	)
+	(wire
+		(pts
+			(xy 339.09 128.27) (xy 339.09 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b92d3bf-416c-4102-bfb9-236fea161592")
 	)
 	(wire
 		(pts
@@ -3396,7 +3512,7 @@
 	)
 	(wire
 		(pts
-			(xy 394.97 102.87) (xy 394.97 134.62)
+			(xy 383.54 48.26) (xy 383.54 80.01)
 		)
 		(stroke
 			(width 0)
@@ -3566,6 +3682,16 @@
 	)
 	(wire
 		(pts
+			(xy 341.63 83.82) (xy 341.63 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f1bad2b-e0c4-4e23-86c9-6d85f33b35be")
+	)
+	(wire
+		(pts
 			(xy 292.1 189.23) (xy 306.07 189.23)
 		)
 		(stroke
@@ -3646,6 +3772,16 @@
 	)
 	(wire
 		(pts
+			(xy 351.79 48.26) (xy 351.79 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77c1de8a-c23d-4f64-aef9-17492355eae0")
+	)
+	(wire
+		(pts
 			(xy 292.1 194.31) (xy 306.07 194.31)
 		)
 		(stroke
@@ -3656,7 +3792,7 @@
 	)
 	(wire
 		(pts
-			(xy 392.43 102.87) (xy 392.43 134.62)
+			(xy 386.08 48.26) (xy 386.08 80.01)
 		)
 		(stroke
 			(width 0)
@@ -3986,13 +4122,13 @@
 	)
 	(wire
 		(pts
-			(xy 351.79 48.26) (xy 351.79 134.62)
+			(xy 381 48.26) (xy 381 80.01)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "acc93f78-4a9d-4499-89f8-18eefacf22c6")
+		(uuid "ac6d3e7c-dc47-426e-8a85-d7002f3c49e8")
 	)
 	(wire
 		(pts
@@ -4006,17 +4142,7 @@
 	)
 	(wire
 		(pts
-			(xy 373.38 102.87) (xy 373.38 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ad806156-b034-4c9c-9535-a588add24932")
-	)
-	(wire
-		(pts
-			(xy 370.84 102.87) (xy 370.84 134.62)
+			(xy 381 97.79) (xy 381 120.65)
 		)
 		(stroke
 			(width 0)
@@ -4053,16 +4179,6 @@
 			(type default)
 		)
 		(uuid "af0b9e0c-ff67-450b-815d-03ccdd0d078c")
-	)
-	(wire
-		(pts
-			(xy 397.51 102.87) (xy 397.51 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "af2f46e2-9d80-4084-9cfb-f952fb1f7da3")
 	)
 	(wire
 		(pts
@@ -4196,6 +4312,16 @@
 	)
 	(wire
 		(pts
+			(xy 354.33 128.27) (xy 354.33 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8dc921a-d8d7-4f18-b826-64f1b01ea8aa")
+	)
+	(wire
+		(pts
 			(xy 101.6 149.86) (xy 115.57 149.86)
 		)
 		(stroke
@@ -4316,6 +4442,16 @@
 	)
 	(wire
 		(pts
+			(xy 383.54 97.79) (xy 383.54 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5c364a4-99eb-4bca-889b-2035e56bdc7a")
+	)
+	(wire
+		(pts
 			(xy 234.95 153.67) (xy 267.97 153.67)
 		)
 		(stroke
@@ -4333,6 +4469,16 @@
 			(type default)
 		)
 		(uuid "c83f38c0-72d8-4b31-92ca-96148e568c74")
+	)
+	(wire
+		(pts
+			(xy 359.41 48.26) (xy 359.41 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca23698f-7227-4ee2-bf2e-6885026b7595")
 	)
 	(wire
 		(pts
@@ -4406,16 +4552,6 @@
 	)
 	(wire
 		(pts
-			(xy 345.44 92.71) (xy 345.44 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d3955034-8515-4126-869f-1972e546ab22")
-	)
-	(wire
-		(pts
 			(xy 306.07 215.9) (xy 292.1 215.9)
 		)
 		(stroke
@@ -4433,6 +4569,16 @@
 			(type default)
 		)
 		(uuid "d5d44026-6bca-46b0-b62e-5a733ab0c0b9")
+	)
+	(wire
+		(pts
+			(xy 344.17 128.27) (xy 344.17 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d88103e1-9c05-4654-9824-653ece31600b")
 	)
 	(wire
 		(pts
@@ -4616,7 +4762,7 @@
 	)
 	(wire
 		(pts
-			(xy 389.89 102.87) (xy 389.89 134.62)
+			(xy 388.62 48.26) (xy 388.62 80.01)
 		)
 		(stroke
 			(width 0)
@@ -4774,6 +4920,16 @@
 		)
 		(uuid "06ba5608-f85b-4085-9b83-04b964fbc567")
 	)
+	(label "Saber_gnd [black]"
+		(at 344.17 102.87 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "079b9750-a9c9-4599-a76d-888df49ba317")
+	)
 	(label "USB12"
 		(at 105.41 179.07 0)
 		(effects
@@ -4885,7 +5041,7 @@
 		(uuid "31b17d65-b144-4c2a-a2c6-1042b3c5b1bb")
 	)
 	(label "linact_curr_5v [red]"
-		(at 351.79 128.27 90)
+		(at 351.79 83.82 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4925,7 +5081,7 @@
 		(uuid "34593d73-2134-4613-ab4f-83d99149f71d")
 	)
 	(label "battery_SDA [green]"
-		(at 375.92 128.27 90)
+		(at 386.08 118.11 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4975,7 +5131,7 @@
 		(uuid "4215f468-fd27-4b91-ad3b-9230fe20de2e")
 	)
 	(label "battery_SCL [yellow]"
-		(at 378.46 128.27 90)
+		(at 388.62 118.11 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5065,17 +5221,17 @@
 		(uuid "54b2b278-7482-492c-9832-1dee60f20612")
 	)
 	(label "batt_curr_gnd [black]"
-		(at 392.43 128.27 90)
+		(at 386.08 53.34 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "5560c72d-45d8-419b-986d-3f2e4bbc98f1")
 	)
 	(label "linact_curr_SCL [yellow]"
-		(at 359.41 128.27 90)
+		(at 359.41 83.82 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5114,6 +5270,16 @@
 		)
 		(uuid "6254cb56-978b-4a08-bc64-495465f16f9e")
 	)
+	(label "Saber_tx [white]"
+		(at 341.63 102.87 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "643e4661-ed25-4cd4-96f2-6aa81ba35cc9")
+	)
 	(label "CAN_L [Green, 22]"
 		(at 113.03 109.22 0)
 		(effects
@@ -5135,12 +5301,12 @@
 		(uuid "6cceaf14-ce21-4a8e-b0fc-b69c575c1820")
 	)
 	(label "batt_curr_SDA [green]"
-		(at 394.97 128.27 90)
+		(at 383.54 53.34 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "6f566b22-f523-41b2-a42c-3dab44d8b777")
 	)
@@ -5214,18 +5380,8 @@
 		)
 		(uuid "88f0e39d-6c85-47e8-a2ef-25acb46bce65")
 	)
-	(label "Saber_5v [red]"
-		(at 340.36 125.73 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8a468c01-2303-491e-b9d1-eb1ff428d547")
-	)
 	(label "linact_curr_SDA [green]"
-		(at 356.87 128.27 90)
+		(at 356.87 83.82 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5243,16 +5399,6 @@
 			(justify right bottom)
 		)
 		(uuid "90fe07a6-8ce5-4be6-a5e0-4114a11aa413")
-	)
-	(label "Linear acutator Current Sense"
-		(at 344.17 34.29 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9275638c-3244-4ed4-b919-6102a85c2e6b")
 	)
 	(label "motor_pwr6 [Red, 10]"
 		(at 106.68 59.69 0)
@@ -5305,7 +5451,7 @@
 		(uuid "9e900044-dced-4adc-bf90-0791d7ee2804")
 	)
 	(label "battery_5v [red]"
-		(at 370.84 128.27 90)
+		(at 381 118.11 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5345,7 +5491,7 @@
 		(uuid "a843463f-48e7-49bc-a212-870d72fc3c3a")
 	)
 	(label "linact_curr_gnd [black]"
-		(at 354.33 128.27 90)
+		(at 354.33 83.82 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5425,12 +5571,12 @@
 		(uuid "b98cf7b2-e7cc-460b-8bfd-c8c25cd19fd9")
 	)
 	(label "batt_curr_SCL [yellow]"
-		(at 397.51 128.27 90)
+		(at 381 53.34 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "bb2dea60-0fe4-4be5-a02a-e4fbdc3ccfc4")
 	)
@@ -5463,16 +5609,6 @@
 			(justify left bottom)
 		)
 		(uuid "bfcb68e9-9833-4663-83aa-fd71c562d151")
-	)
-	(label "Saber_tx [white]"
-		(at 342.9 127 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "bfe05236-cdf3-425e-a4d7-2a3696159023")
 	)
 	(label "USB5"
 		(at 105.41 157.48 0)
@@ -5545,12 +5681,12 @@
 		(uuid "d94bcea3-4778-47e6-bfca-9238ff97ef23")
 	)
 	(label "batt_curr_5v [red]"
-		(at 389.89 128.27 90)
+		(at 388.62 53.34 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "da8559f1-5d2c-42e4-bd04-5e66154cf27c")
 	)
@@ -5565,7 +5701,7 @@
 		(uuid "e9587647-eed1-40d9-930b-341c91db3a00")
 	)
 	(label "battery_gnd [black]"
-		(at 373.38 128.27 90)
+		(at 383.54 118.11 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5583,16 +5719,6 @@
 			(justify left bottom)
 		)
 		(uuid "ec33b03e-35de-4493-9e57-46dc1b286e87")
-	)
-	(label "Saber_gnd [black]"
-		(at 345.44 125.73 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ed7b92a9-0b24-49a0-bd4e-42985e82594e")
 	)
 	(label "USB2"
 		(at 52.07 167.64 0)
@@ -5633,6 +5759,16 @@
 			(justify left bottom)
 		)
 		(uuid "fb17f33d-f8e3-4cff-9de8-61271ca63ed8")
+	)
+	(label "Saber_5v [red]"
+		(at 339.09 102.87 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fb1db358-e57d-483b-b26d-27f31169c0b8")
 	)
 	(label "strain_gnd_3 [black]"
 		(at 241.3 229.87 0)
@@ -5817,7 +5953,7 @@
 		(dnp no)
 		(uuid "0c4121bd-803f-4583-8412-e01206ef8981")
 		(property "Reference" "sabertooth_m2"
-			(at 331.47 71.374 0)
+			(at 328.422 67.818 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6507,6 +6643,110 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Generic:Conn_01x09")
+		(at 349.25 109.22 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "337faea4-8b34-447e-8a8f-380659a9d155")
+		(property "Reference" "Dsub_in4"
+			(at 346.71 112.014 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x09"
+			(at 350.5199 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 349.25 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 349.25 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x09, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 349.25 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "8"
+			(uuid "9ee4caf7-10de-4db8-93b5-3b01cb9113d1")
+		)
+		(pin "1"
+			(uuid "f1c9ac6a-35b4-474b-8473-06f533e2c403")
+		)
+		(pin "4"
+			(uuid "1bb6932b-70c2-4b2f-8075-79f2ec159b77")
+		)
+		(pin "5"
+			(uuid "9ed885c9-131c-4394-bf30-09037966f46b")
+		)
+		(pin "2"
+			(uuid "c2a5dff2-4319-45e6-bbc6-fe90693cb186")
+		)
+		(pin "3"
+			(uuid "3a203d3c-fcab-4e9c-9048-7a860d3490cd")
+		)
+		(pin "6"
+			(uuid "ba53c19b-b71e-4f9f-b087-9db7bb02f52b")
+		)
+		(pin "7"
+			(uuid "1e3fbf1a-0c09-4c55-9429-88034838f6bc")
+		)
+		(pin "9"
+			(uuid "0a4fb019-d6b6-4f04-a831-62a1ca418227")
+		)
+		(instances
+			(project "26-27_wiring"
+				(path "/a60ca532-493e-4aa4-b72d-03e0a13b0531"
+					(reference "Dsub_in4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Generic:Conn_01x04")
 		(at 232.41 166.37 0)
 		(mirror y)
@@ -7013,7 +7253,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
-		(at 342.9 139.7 90)
+		(at 341.63 139.7 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -7024,7 +7264,7 @@
 		(dnp no)
 		(uuid "5ac7ed1d-8535-469a-a699-8ef61e159ddd")
 		(property "Reference" "serial_in1"
-			(at 345.948 143.51 90)
+			(at 344.678 143.51 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7035,7 +7275,7 @@
 			)
 		)
 		(property "Value" "Conn_01x03"
-			(at 347.98 138.4301 90)
+			(at 346.71 138.4301 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7047,7 +7287,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 342.9 139.7 0)
+			(at 341.63 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7058,7 +7298,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 342.9 139.7 0)
+			(at 341.63 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7069,7 +7309,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 342.9 139.7 0)
+			(at 341.63 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7196,7 +7436,7 @@
 		(dnp no)
 		(uuid "630a8e69-48ed-4289-8a23-381dd1f7c607")
 		(property "Reference" "sabertooth_m1"
-			(at 304.8 71.374 0)
+			(at 301.244 66.04 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7449,7 +7689,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x04")
-		(at 373.38 139.7 90)
+		(at 383.54 125.73 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -7459,8 +7699,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6fafdec3-0be4-421f-b00d-0a225ec42fa4")
-		(property "Reference" "i2c_in2"
-			(at 374.65 143.51 90)
+		(property "Reference" "battery_data_1"
+			(at 384.81 129.54 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7470,7 +7710,7 @@
 			)
 		)
 		(property "Value" "Conn_01x04"
-			(at 374.65 143.51 90)
+			(at 384.81 129.54 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7481,7 +7721,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 373.38 139.7 0)
+			(at 383.54 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7492,7 +7732,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 373.38 139.7 0)
+			(at 383.54 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7503,7 +7743,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 373.38 139.7 0)
+			(at 383.54 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7528,7 +7768,7 @@
 		(instances
 			(project "26-27_wiring"
 				(path "/a60ca532-493e-4aa4-b72d-03e0a13b0531"
-					(reference "i2c_in2")
+					(reference "battery_data_1")
 					(unit 1)
 				)
 			)
@@ -7558,6 +7798,7 @@
 		)
 		(property "Value" "Conn_01x04"
 			(at 355.6 39.37 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8052,6 +8293,109 @@
 			(project "26-27_wiring"
 				(path "/a60ca532-493e-4aa4-b72d-03e0a13b0531"
 					(reference "linact_front1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x09")
+		(at 349.25 123.19 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "79ecc6b7-c148-49d6-8a95-456bc7eb1376")
+		(property "Reference" "Dsub_out4"
+			(at 355.092 121.158 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x09"
+			(at 350.5199 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 349.25 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 349.25 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x09, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 349.25 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "8"
+			(uuid "0a8844fb-433d-4cb0-b7da-1b5c4cedf1d0")
+		)
+		(pin "1"
+			(uuid "74b9acab-ec1a-47db-b2f6-bb20c2dff6a3")
+		)
+		(pin "4"
+			(uuid "94a2af79-daf0-4067-b13d-066753ea00fe")
+		)
+		(pin "5"
+			(uuid "8f26cf9a-e31f-40c8-b9cf-aee835861eff")
+		)
+		(pin "2"
+			(uuid "cbc01943-4e66-411e-8f3a-b7f73fe3beb7")
+		)
+		(pin "3"
+			(uuid "f29cc23b-9e2b-4f67-b95c-1f1dd77f18f9")
+		)
+		(pin "6"
+			(uuid "1364edde-448f-4dc5-9600-cb3a90278df7")
+		)
+		(pin "7"
+			(uuid "980670d8-7797-4ba2-9b7a-aefc038bb97c")
+		)
+		(pin "9"
+			(uuid "8a717331-ce87-4e42-b29a-a436d5e42afa")
+		)
+		(instances
+			(project "26-27_wiring"
+				(path "/a60ca532-493e-4aa4-b72d-03e0a13b0531"
+					(reference "Dsub_out4")
 					(unit 1)
 				)
 			)
@@ -8630,7 +8974,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x04")
-		(at 373.38 97.79 90)
+		(at 383.54 92.71 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8639,8 +8983,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8d3c5acb-7a0a-448b-84a1-9ec0916a1c78")
-		(property "Reference" "battery_data1"
-			(at 374.65 93.98 90)
+		(property "Reference" "battery_curr2"
+			(at 397.764 92.456 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8650,7 +8994,7 @@
 			)
 		)
 		(property "Value" "Conn_01x04"
-			(at 374.65 93.98 90)
+			(at 384.81 88.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8661,7 +9005,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 373.38 97.79 0)
+			(at 383.54 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8672,7 +9016,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 373.38 97.79 0)
+			(at 383.54 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8683,7 +9027,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 373.38 97.79 0)
+			(at 383.54 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8708,7 +9052,7 @@
 		(instances
 			(project "26-27_wiring"
 				(path "/a60ca532-493e-4aa4-b72d-03e0a13b0531"
-					(reference "battery_data1")
+					(reference "battery_curr2")
 					(unit 1)
 				)
 			)
@@ -9392,7 +9736,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
-		(at 342.9 87.63 90)
+		(at 341.63 78.74 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9402,7 +9746,7 @@
 		(dnp no)
 		(uuid "a645a7a6-d66d-4699-8b75-40e852827150")
 		(property "Reference" "Sabertooth_data1"
-			(at 330.2 84.074 90)
+			(at 328.93 75.184 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9413,7 +9757,7 @@
 			)
 		)
 		(property "Value" "Conn_01x03"
-			(at 347.98 88.8999 90)
+			(at 346.71 80.0099 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9425,7 +9769,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 342.9 87.63 0)
+			(at 341.63 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9436,7 +9780,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 342.9 87.63 0)
+			(at 341.63 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9447,7 +9791,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 342.9 87.63 0)
+			(at 341.63 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10759,7 +11103,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x04")
-		(at 392.43 97.79 90)
+		(at 386.08 85.09 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10769,7 +11113,7 @@
 		(dnp no)
 		(uuid "cbf76a37-298d-4669-a6bc-6dcb3c040b8d")
 		(property "Reference" "battery_curr1"
-			(at 393.7 93.98 90)
+			(at 397.51 85.09 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10779,7 +11123,7 @@
 			)
 		)
 		(property "Value" "Conn_01x04"
-			(at 393.7 93.98 90)
+			(at 384.81 88.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10790,7 +11134,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 392.43 97.79 0)
+			(at 386.08 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10801,7 +11145,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 392.43 97.79 0)
+			(at 386.08 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10812,7 +11156,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 392.43 97.79 0)
+			(at 386.08 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10845,7 +11189,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x04")
-		(at 392.43 139.7 90)
+		(at 386.08 43.18 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -10855,8 +11199,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cc8243e5-f847-4200-bffe-ae497c7c1a99")
-		(property "Reference" "i2c_in3"
-			(at 393.7 143.51 90)
+		(property "Reference" "linact_currsense_data2"
+			(at 382.524 40.132 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10866,7 +11210,7 @@
 			)
 		)
 		(property "Value" "Conn_01x04"
-			(at 393.7 143.51 90)
+			(at 384.81 39.37 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10877,7 +11221,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 392.43 139.7 0)
+			(at 386.08 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10888,7 +11232,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 392.43 139.7 0)
+			(at 386.08 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10899,7 +11243,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 392.43 139.7 0)
+			(at 386.08 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10924,7 +11268,7 @@
 		(instances
 			(project "26-27_wiring"
 				(path "/a60ca532-493e-4aa4-b72d-03e0a13b0531"
-					(reference "i2c_in3")
+					(reference "linact_currsense_data2")
 					(unit 1)
 				)
 			)
@@ -12199,6 +12543,12 @@
 		(uuid "36f31771-ec30-4c7a-a1e2-ce79bdefe9f0")
 		(members "3252a5b8-618b-4b66-8071-19a0f2267a5f" "c0b37b7e-c7f2-41b7-a414-ae213ea04042"
 			"dff9e8cd-e2b0-469a-b71f-467634f0483d" "f364c406-e694-4173-8987-824c5d359964"
+		)
+	)
+	(group ""
+		(uuid "de1e97d7-223b-4a15-ab66-7982049f8b75")
+		(members "1a717c9f-0bc9-4d30-9439-51c6eb90e92e" "337faea4-8b34-447e-8a8f-380659a9d155"
+			"5ab3cbfd-34da-40b1-8c7b-e586d8adb386" "79ecc6b7-c148-49d6-8a95-456bc7eb1376"
 		)
 	)
 	(sheet_instances
