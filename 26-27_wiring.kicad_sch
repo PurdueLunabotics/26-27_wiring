@@ -2303,8 +2303,8 @@
 		(uuid "671a72d7-8b4a-47d5-9ab2-0416f12251b1")
 	)
 	(rectangle
-		(start 45.085 34.925)
-		(end 63.5 53.34)
+		(start 45.085 36.83)
+		(end 66.04 53.34)
 		(stroke
 			(width 0)
 			(type default)
@@ -2399,7 +2399,7 @@
 		(uuid "a8e00fab-0723-4361-add6-1f65abeea137")
 	)
 	(rectangle
-		(start 23.495 34.925)
+		(start 23.495 36.83)
 		(end 41.275 53.34)
 		(stroke
 			(width 0)
@@ -2704,7 +2704,7 @@
 	)
 	(text "Power Meter"
 		(exclude_from_sim no)
-		(at 51.308 33.782 0)
+		(at 51.308 35.306 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2764,7 +2764,7 @@
 	)
 	(text "BMS"
 		(exclude_from_sim no)
-		(at 26.924 33.782 0)
+		(at 25.654 35.306 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3764,7 +3764,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 34.29) (xy 83.82 34.29)
+			(xy 68.58 34.29) (xy 83.82 34.29)
 		)
 		(stroke
 			(width 0)
@@ -3994,7 +3994,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 25.4) (xy 64.77 35.56)
+			(xy 66.04 25.4) (xy 66.04 35.56)
 		)
 		(stroke
 			(width 0)
@@ -4564,7 +4564,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 34.29) (xy 67.31 25.4)
+			(xy 68.58 34.29) (xy 68.58 25.4)
 		)
 		(stroke
 			(width 0)
@@ -4744,16 +4744,6 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 25.4) (xy 62.23 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b4b7a87e-21f9-4eb9-912c-7b7895cc6f91")
-	)
-	(wire
-		(pts
 			(xy 267.97 100.33) (xy 267.97 109.22)
 		)
 		(stroke
@@ -4894,6 +4884,16 @@
 	)
 	(wire
 		(pts
+			(xy 63.5 25.4) (xy 63.5 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c360d438-a711-449c-a776-4dacae9da1d4")
+	)
+	(wire
+		(pts
 			(xy 234.95 148.59) (xy 267.97 148.59)
 		)
 		(stroke
@@ -4994,7 +4994,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 35.56) (xy 69.85 35.56)
+			(xy 66.04 35.56) (xy 69.85 35.56)
 		)
 		(stroke
 			(width 0)
@@ -5411,6 +5411,16 @@
 			(type default)
 		)
 		(uuid "f868492c-c838-4a51-87c6-5b2b4a079aab")
+	)
+	(wire
+		(pts
+			(xy 63.5 44.45) (xy 62.23 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa0458cd-e8bf-4560-99c1-ca817ad7907f")
 	)
 	(wire
 		(pts
@@ -5903,7 +5913,7 @@
 		(uuid "6c1c0d6e-3873-46ab-9bd6-224e922a24a0")
 	)
 	(label "T_in [Red, 10]"
-		(at 62.23 39.37 90)
+		(at 63.5 39.37 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9798,7 +9808,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
-		(at 64.77 20.32 90)
+		(at 66.04 20.32 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9808,7 +9818,7 @@
 		(dnp no)
 		(uuid "806fe868-6969-4081-bc9b-0b8177cdcf50")
 		(property "Reference" "T_junction1"
-			(at 67.818 16.51 90)
+			(at 69.088 16.51 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9819,7 +9829,7 @@
 			)
 		)
 		(property "Value" "Conn_01x03"
-			(at 69.85 21.5899 90)
+			(at 71.12 21.5899 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9831,7 +9841,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 64.77 20.32 0)
+			(at 66.04 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9842,7 +9852,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.77 20.32 0)
+			(at 66.04 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9853,7 +9863,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 64.77 20.32 0)
+			(at 66.04 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
