@@ -2303,6 +2303,18 @@
 		(uuid "671a72d7-8b4a-47d5-9ab2-0416f12251b1")
 	)
 	(rectangle
+		(start 45.085 34.925)
+		(end 63.5 53.34)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "6c4a13f9-7d4b-4dcb-9b5c-3f5c4e032703")
+	)
+	(rectangle
 		(start 151.765 60.96)
 		(end 173.355 104.14)
 		(stroke
@@ -2387,8 +2399,8 @@
 		(uuid "a8e00fab-0723-4361-add6-1f65abeea137")
 	)
 	(rectangle
-		(start 29.845 34.925)
-		(end 61.595 51.435)
+		(start 23.495 34.925)
+		(end 43.18 53.34)
 		(stroke
 			(width 0)
 			(type default)
@@ -2690,6 +2702,16 @@
 		)
 		(uuid "7bb1f203-0160-4586-b588-3fdf24542f31")
 	)
+	(text "Power Meter"
+		(exclude_from_sim no)
+		(at 51.308 33.782 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "816d2767-3536-43e7-98c2-eaab36410b81")
+	)
 	(text "Linear Actuators"
 		(exclude_from_sim no)
 		(at 353.314 17.272 0)
@@ -2742,7 +2764,7 @@
 	)
 	(text "BMS"
 		(exclude_from_sim no)
-		(at 33.274 33.782 0)
+		(at 26.924 33.782 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2761,6 +2783,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "059e6589-e884-4176-8ae2-46a1d4fdbe6d")
+	)
+	(junction
+		(at 64.77 57.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "06c97d95-a730-4336-a829-354c16149d67")
 	)
 	(junction
 		(at 76.2 60.96)
@@ -2787,12 +2815,6 @@
 		(uuid "6682438c-da7b-4a6c-b11d-4b78e78a9ae7")
 	)
 	(junction
-		(at 66.04 44.45)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "885ff7c4-722b-45c0-b4bd-b42830144020")
-	)
-	(junction
 		(at 166.37 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2811,6 +2833,12 @@
 		(uuid "95a2166e-2842-449d-9d51-af2829327e01")
 	)
 	(junction
+		(at 66.04 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "963fdbd2-97eb-43cc-bddf-073881093261")
+	)
+	(junction
 		(at 243.84 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2827,12 +2855,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d929fa7e-7655-4825-96a3-f39504569e05")
-	)
-	(junction
-		(at 64.77 57.15)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e0779569-c674-4941-967e-6871102b67bc")
 	)
 	(junction
 		(at 193.04 106.68)
@@ -3126,16 +3148,6 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 44.45) (xy 57.15 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "18c7b14d-5f43-45bb-b002-52b64333d7ed")
-	)
-	(wire
-		(pts
 			(xy 237.49 191.77) (xy 267.97 191.77)
 		)
 		(stroke
@@ -3253,6 +3265,26 @@
 			(type default)
 		)
 		(uuid "202ce3aa-a809-4480-8969-a088b30ec0fe")
+	)
+	(wire
+		(pts
+			(xy 40.64 46.99) (xy 46.99 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20892cba-7352-4cda-b2be-0f22c6204965")
+	)
+	(wire
+		(pts
+			(xy 40.64 44.45) (xy 46.99 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20beb91b-0783-4c97-8741-128015b903c3")
 	)
 	(wire
 		(pts
@@ -3506,7 +3538,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 57.15) (xy 64.77 57.15)
+			(xy 57.15 57.15) (xy 64.77 57.15)
 		)
 		(stroke
 			(width 0)
@@ -3756,7 +3788,7 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 44.45) (xy 31.75 44.45)
+			(xy 19.05 44.45) (xy 25.4 44.45)
 		)
 		(stroke
 			(width 0)
@@ -4036,16 +4068,6 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 46.99) (xy 64.77 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "69a67374-6e08-437c-9c41-06ff5def4e47")
-	)
-	(wire
-		(pts
 			(xy 116.84 40.64) (xy 116.84 44.45)
 		)
 		(stroke
@@ -4256,7 +4278,7 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 46.99) (xy 31.75 46.99)
+			(xy 19.05 46.99) (xy 25.4 46.99)
 		)
 		(stroke
 			(width 0)
@@ -4633,6 +4655,16 @@
 			(type default)
 		)
 		(uuid "a84ef0d2-cbae-4af1-8a1f-245027dc47cc")
+	)
+	(wire
+		(pts
+			(xy 62.23 46.99) (xy 64.77 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aac77a27-c41e-494f-aaa4-d73bca6411ee")
 	)
 	(wire
 		(pts
@@ -5406,6 +5438,16 @@
 	)
 	(wire
 		(pts
+			(xy 62.23 44.45) (xy 66.04 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3bfef9a-6178-4b8a-9c82-8da23e11ffb4")
+	)
+	(wire
+		(pts
 			(xy 237.49 196.85) (xy 267.97 196.85)
 		)
 		(stroke
@@ -5895,7 +5937,7 @@
 		(uuid "62026f69-6621-495e-b22c-9ab40eb1cc89")
 	)
 	(label "Battery_GND [Black, 10]"
-		(at 28.4894 46.99 270)
+		(at 22.1394 46.99 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5933,6 +5975,16 @@
 			(justify right bottom)
 		)
 		(uuid "6f566b22-f523-41b2-a42c-3dab44d8b777")
+	)
+	(label "Meter_GND [Black, 10]"
+		(at 44.45 46.99 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7171ed41-45d9-4126-bd9f-b0f07d10781e")
 	)
 	(label "motor_pwr1 [Red, 10]"
 		(at 129.54 46.99 0)
@@ -6025,7 +6077,7 @@
 		(uuid "9008476a-3751-4179-ae40-8a1792f18316")
 	)
 	(label "rail_gnd [Black, 10]"
-		(at 63.5 57.15 180)
+		(at 57.15 57.15 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6115,7 +6167,7 @@
 		(uuid "a24159d7-0646-4a9a-b97e-710414bf233f")
 	)
 	(label "Battery_12V [Red, 10]"
-		(at 29.21 44.45 90)
+		(at 22.86 44.45 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6383,6 +6435,16 @@
 			(justify left bottom)
 		)
 		(uuid "f1b291b9-3e75-4fa3-86d0-a953af7fde7f")
+	)
+	(label "Meter_12V [Red, 10]"
+		(at 44.45 44.45 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f42b2455-2a28-49fc-a334-3978d0d9c23a")
 	)
 	(label "motor_pwr2 [Red, 10]"
 		(at 129.54 49.53 0)
@@ -7799,7 +7861,8 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
-		(at 36.83 44.45 0)
+		(at 57.15 44.45 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7807,9 +7870,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "3ccbae96-472b-44bd-b793-50ec8d3758d8")
-		(property "Reference" "BMS_battery1"
-			(at 36.83 38.1 0)
+		(uuid "39a8d18c-2192-4dcb-bf70-39d5c064a9a8")
+		(property "Reference" "Meter_robot"
+			(at 57.658 51.562 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7819,7 +7882,7 @@
 			)
 		)
 		(property "Value" "Conn_01x02"
-			(at 36.83 40.64 0)
+			(at 57.912 49.784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7829,7 +7892,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 36.83 44.45 0)
+			(at 57.15 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7840,7 +7903,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 36.83 44.45 0)
+			(at 57.15 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7851,7 +7914,86 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 36.83 44.45 0)
+			(at 57.15 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e56eb7a4-e288-44dd-904a-670cd78cfe0f")
+		)
+		(pin "2"
+			(uuid "8b203c39-e61a-452d-9796-aafabe18b19d")
+		)
+		(instances
+			(project "26-27_wiring"
+				(path "/a60ca532-493e-4aa4-b72d-03e0a13b0531"
+					(reference "Meter_robot")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 30.48 44.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3ccbae96-472b-44bd-b793-50ec8d3758d8")
+		(property "Reference" "BMS_battery1"
+			(at 30.48 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x02"
+			(at 30.48 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 30.48 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 30.48 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 30.48 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10966,7 +11108,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
-		(at 20.32 44.45 0)
+		(at 13.97 44.45 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -10978,7 +11120,7 @@
 		(fields_autoplaced yes)
 		(uuid "a8156c3b-5dbf-42d5-9319-4a7d65ec54e0")
 		(property "Reference" "Battery1"
-			(at 20.32 38.1 0)
+			(at 13.97 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10988,7 +11130,7 @@
 			)
 		)
 		(property "Value" "Conn_01x02"
-			(at 20.32 40.64 0)
+			(at 13.97 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10998,7 +11140,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 20.32 44.45 0)
+			(at 13.97 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11009,7 +11151,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 20.32 44.45 0)
+			(at 13.97 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11020,7 +11162,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 20.32 44.45 0)
+			(at 13.97 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11280,6 +11422,85 @@
 			(project "26-27_wiring"
 				(path "/a60ca532-493e-4aa4-b72d-03e0a13b0531"
 					(reference "Canivore1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 52.07 44.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b1be1fad-1337-4632-b607-2184168b132d")
+		(property "Reference" "Meter_battery"
+			(at 52.07 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x02"
+			(at 52.07 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 52.07 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 52.07 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6ea2ee5b-1333-4395-bb0a-a586adf83165")
+		)
+		(pin "2"
+			(uuid "4461847e-5736-421a-905e-155c445eeacc")
+		)
+		(instances
+			(project "26-27_wiring"
+				(path "/a60ca532-493e-4aa4-b72d-03e0a13b0531"
+					(reference "Meter_battery")
 					(unit 1)
 				)
 			)
@@ -13484,7 +13705,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
-		(at 52.07 44.45 0)
+		(at 35.56 44.45 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -13495,7 +13716,7 @@
 		(dnp no)
 		(uuid "ea2aca58-2971-4234-889e-2871d2aa468e")
 		(property "Reference" "BMS_robot1"
-			(at 52.07 38.1 0)
+			(at 36.068 51.562 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13505,7 +13726,7 @@
 			)
 		)
 		(property "Value" "Conn_01x02"
-			(at 52.07 40.64 0)
+			(at 36.322 49.784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13515,7 +13736,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 52.07 44.45 0)
+			(at 35.56 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13526,7 +13747,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 52.07 44.45 0)
+			(at 35.56 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13537,7 +13758,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 52.07 44.45 0)
+			(at 35.56 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
