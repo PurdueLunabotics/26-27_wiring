@@ -11,15 +11,15 @@ DEFAULT_BEND_RADIUS = ""
 
 # Default bend radius by wire gauge
 GAUGE_BEND_RADIUS = {
-    "10": "1",
-    "16": "0.75",
-    "22": "0.5",
+    "10": "", #1
+    "16": "", #0.75
+    "22": "", #0.5
 }
 
 # Format: "KEYWORD": (Color, Gauge, Diameter, Insulation, Bend Radius)
 # Leave a field as "" to fall back to the default or gauge-based lookup.
 NET_RULES = {
-    "USB": ("Black", "", "5", "0", "1")
+    "USB": ("Black", "", "5", "0", "")
 }
 
 HEADERS = [
