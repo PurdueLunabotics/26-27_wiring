@@ -6072,7 +6072,7 @@
 		)
 		(uuid "bf17a6d1-5f4d-4200-a071-844bd30c88db")
 	)
-	(label "USB1"
+	(label "USB10"
 		(at 52.07 162.56 0)
 		(effects
 			(font
@@ -6192,7 +6192,7 @@
 		)
 		(uuid "ec33b03e-35de-4493-9e57-46dc1b286e87")
 	)
-	(label "USB2"
+	(label "USB11"
 		(at 52.07 167.64 0)
 		(effects
 			(font
