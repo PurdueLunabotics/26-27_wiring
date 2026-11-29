@@ -416,7 +416,7 @@
         "uuid": "a60ca532-493e-4aa4-b72d-03e0a13b0531"
       }
     ],
-    "used_designators": "front_left_can1,serial_in1-2,back_arm_pwr1,USB_in1,GND_bus1,12V_bus1,Canivore1-2,back_arm_can1,back_left_can1-2,Estop1,back_left_pwr1,back_right_pwr1,Usb_bulkhead_in1-3,Global1-2,Battery1,front_arm_pwr1,battery_curr1-2,battery_data_1,BMS_battery1,Strain_gauge_in1-6,linact_back1,BMS_robot1,Dsub_in1-4,Meter_battery1,Dsub_out1-4,Usb_bulkhead_out1-3,encoder_in1-2,encoder_out1-2,Ethernet1,Ethernet_bulkhead_in1-2,Ethernet_bulkhead_out1-2,USB_hub_in1-2,Flyback_diode1,Framework_side_usb1,front_arm_can1,Front_left_pwr1,front_right_can1,front_right_pwr1,linact_front1,Hub1-2,i2c_in1-4,Lidar1,linact_currsense_data1-2,linact_currsense_1-2,Meter_robot1,sabertooth_pwrin1,Pico_USB1,USBC_converter1,Realsense1-3,Relay1,Relay_control1,Sabertooth_data1,sabertooth_m1-2,Strain_gauge_out1-6,T_junction1",
+    "used_designators": "Usb_bulkhead_out4,battery_curr3-4,Usb_bulkhead_in4,USBC_converter1,fw_power1-2",
     "variants": []
   },
   "sheets": [
