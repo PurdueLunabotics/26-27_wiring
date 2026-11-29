@@ -416,7 +416,7 @@
         "uuid": "a60ca532-493e-4aa4-b72d-03e0a13b0531"
       }
     ],
-    "used_designators": "Usb_bulkhead_out4,battery_curr3-4,Usb_bulkhead_in4,USBC_converter1,fw_power1-2",
+    "used_designators": "Dsub_in5,Dusb_out3",
     "variants": []
   },
   "sheets": [
